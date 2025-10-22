@@ -16,15 +16,15 @@ export default function Contact() {
           bradenwingfieldcareers@gmail.com
         </a>
 
-        <span className="hidden md:inline-block text-gray-400">|</span>
+        {/* <span className="hidden md:inline-block text-gray-400">|</span> */}
 
-        <a
+        {/* <a
           href="/Wingfield, Braden Resume.pdf"
           download
           className="inline-block px-5 py-3 rounded-xl border border-gray-300 text-black font-medium hover:bg-gray-100 transition"
         >
           Download Resume
-        </a>
+        </a> */}
       </div>
 
       <div className="flex justify-center gap-6 text-2xl text-gray-700">
