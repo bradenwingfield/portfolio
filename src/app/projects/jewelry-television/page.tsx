@@ -97,7 +97,7 @@ export default function JTVPage() {
             <h2 className="text-xl font-semibold mb-4">Tech Stack</h2>
             <div className="grid grid-cols-4 gap-4">
               {[
-                { src: '/icons/python.svg', alt: 'Python', link: 'https://www.python.org/://react.dev' },
+                { src: '/icons/python.svg', alt: 'Python', link: 'https://www.python.org' },
                 { src: '/icons/googlesheets.svg', alt: 'Google Sheets', link: 'https://workspace.google.com/products/sheets/' },
               ].map(({ src, alt, link }) => (
                 <a
@@ -118,7 +118,7 @@ export default function JTVPage() {
             <h2 className="text-xl font-semibold mb-4">Learn More</h2>
             <ul className="space-y-2 text-sm">
               <li>
-                <a href="https://jtv.org" className="text-blue-600 hover:underline" target="_blank" rel="noopener noreferrer">
+                <a href="https://jtv.com" className="text-blue-600 hover:underline" target="_blank" rel="noopener noreferrer">
                   JTV Website
                 </a>
               </li>
