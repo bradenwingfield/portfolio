@@ -49,7 +49,7 @@ export default function RootLayout({
       <body className={`${inter.className} bg-white text-black`}>
         <Navbar />
         {children}
-        <Analytics />
+        {process.env.VERCEL ? <Analytics /> : null}
       </body>
     </html>
   )
